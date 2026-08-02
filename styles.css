@@ -1,6 +1,6 @@
 @font-face {
   font-family: "Cormorant";
-  src: url("assets/fonts/cormorant-cyrillic.woff2") format("woff2");
+  src: url("cormorant-cyrillic.woff2") format("woff2");
   font-style: normal;
   font-weight: 300 700;
   font-display: swap;
@@ -9,7 +9,7 @@
 
 @font-face {
   font-family: "Cormorant";
-  src: url("assets/fonts/cormorant-latin.woff2") format("woff2");
+  src: url("cormorant-latin.woff2") format("woff2");
   font-style: normal;
   font-weight: 300 700;
   font-display: swap;
@@ -18,7 +18,7 @@
 
 @font-face {
   font-family: "Manrope";
-  src: url("assets/fonts/manrope-cyrillic.woff2") format("woff2");
+  src: url("manrope-cyrillic.woff2") format("woff2");
   font-style: normal;
   font-weight: 200 800;
   font-display: swap;
@@ -27,7 +27,7 @@
 
 @font-face {
   font-family: "Manrope";
-  src: url("assets/fonts/manrope-latin.woff2") format("woff2");
+  src: url("manrope-latin.woff2") format("woff2");
   font-style: normal;
   font-weight: 200 800;
   font-display: swap;
